@@ -14,4 +14,4 @@ BrowserSDR uses the common CU8 convention shared with SignalExplorer: `float = (
 
 Replay accepts binaries up to 32 MiB with JSON sidecars up to 1 MiB, sample rates from 8,000 to 3,200,000 samples/s plus supported native 4.8, 9.6 and 19.2 MS/s profiles, and a channel that fits the captured passband. Known gap durations are preserved; unknown-duration gaps reset processing without inventing elapsed time. Total replay time including known gaps is limited to one hour. A rejected receiver command closes the session before restart is enabled. BrowserSDR retains sole ownership when USB or audio release fails, blocks a replacement connection, and lets **Disconnect** retry the failed release. Concurrent disconnect requests share one close operation, and permission or startup that completes after cancellation is closed instead of restoring the session.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)

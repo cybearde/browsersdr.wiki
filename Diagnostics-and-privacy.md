@@ -13,4 +13,4 @@ collector does not store an IP address or IP-derived identifier; the report endp
 must also be excluded from web-server and upstream access logs. See the
 error-reporting design and privacy boundary.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)

@@ -11,4 +11,4 @@ Open the localhost URL printed by Vite. `localhost` is treated as a secure conte
 
 Before connecting, **Setup help** offers device-specific instructions for the browser-detected OS, with a manual OS selector. Receiver errors show a short recovery hint, a retry or release action, and expandable **Show recovery steps**. Linux RTL-SDR guidance includes temporary DVB-driver unloading; other hints cover USB permissions, WinUSB, reconnecting and power cycling. BrowserSDR cannot inspect host drivers or run these commands. Cancelling the device chooser remains a normal status and does not create an error report.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)

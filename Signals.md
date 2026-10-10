@@ -12,4 +12,4 @@ Every live or replay mode transition configures the selected digital decoder wit
 
 In WBFM, the Radio Data System panel decodes validated RDS groups from the raw FM multiplex before audio low-pass/de-emphasis. It reports PI, complete Programme Service and RadioText when available, and otherwise says **No RDS decoded**. Retuning, changing mode or changing station clears prior text; a visible 57 kHz peak alone is never treated as decoded RDS.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)

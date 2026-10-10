@@ -12,4 +12,4 @@ see [third-party notices](https://github.com/cybearde/browsersdr/blob/main/THIRD
 full application licence and notices. Every static build includes `LICENSE.txt`,
 `NOTICE.txt` and `THIRD_PARTY_NOTICES.txt` alongside the application assets.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)

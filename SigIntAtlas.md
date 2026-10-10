@@ -63,4 +63,4 @@ only their saved byte range. Timed capture, separate saved-range PI/PS guidance,
 next station**, and a retained previous-recording link support repeated reception work.
 See the reception workflow for provenance, bounds and validation scope.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)

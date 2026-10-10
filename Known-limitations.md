@@ -11,4 +11,4 @@ Use a current desktop Chrome or Edge over HTTPS or localhost for local WebUSB ra
 - Recording storage is bounded: up to 2 GiB with OPFS, 32 MiB in memory, and 32 MiB for replay imports or ZIP data. Download retained captures before closing or reloading.
 - Automated CI uses synthetic data, mocks and licensed test fixtures. Optional private RF and real-stack checks can skip; such skips are not hardware or live-service acceptance.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)

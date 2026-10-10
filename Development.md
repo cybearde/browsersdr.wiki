@@ -30,7 +30,7 @@ This explicit validation page performs bounded readbacks; the normal receiver
 does not. See GPU FFT experiment for results, limits and manual
 hardware checks.
 
-[Wiki home](Home)
+[Wiki home](https://github.com/cybearde/browsersdr/wiki/Home)
 
 ## Public checkout
 
